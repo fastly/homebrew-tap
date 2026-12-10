@@ -5,12 +5,12 @@
 class Fastly < Formula
   desc "A CLI for interacting with the Fastly platform"
   homepage "https://github.com/fastly/cli"
-  version "17.3.0"
+  version "18.0.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/fastly/cli/releases/download/v17.3.0/fastly_v17.3.0_darwin-amd64.tar.gz"
-      sha256 "12834237ae18cfb4e143ed3c7bc5a4941cc88a8572c5f7b570a222230247544d"
+      url "https://github.com/fastly/cli/releases/download/v18.0.0/fastly_v18.0.0_darwin-amd64.tar.gz"
+      sha256 "40e2c6312f69560265ae3c8ca838d4188187fdf851c4ec5eb4729d4e8de2e4fe"
 
       define_method(:install) do
         system "make" if build.head?
@@ -20,8 +20,8 @@ class Fastly < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/fastly/cli/releases/download/v17.3.0/fastly_v17.3.0_darwin-arm64.tar.gz"
-      sha256 "f0922b2edfa089a65e5839339a68fa90ed7f23a7a40e45098e927f53e43ca2b3"
+      url "https://github.com/fastly/cli/releases/download/v18.0.0/fastly_v18.0.0_darwin-arm64.tar.gz"
+      sha256 "888319a9b470d170d9d2cc8767949caa4a62cb8591929a1329aff69124ecd6fe"
 
       define_method(:install) do
         system "make" if build.head?
@@ -34,8 +34,8 @@ class Fastly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fastly/cli/releases/download/v17.3.0/fastly_v17.3.0_linux-amd64.tar.gz"
-      sha256 "d620cb99c9d8c48cb7573aa91830999a6a9713861dc53653c1a003120ea5c94e"
+      url "https://github.com/fastly/cli/releases/download/v18.0.0/fastly_v18.0.0_linux-amd64.tar.gz"
+      sha256 "293850fef9192ebe6f051e1d285fb55ee7912c8244e9f1da7682584143b27d4c"
       define_method(:install) do
         system "make" if build.head?
         bin.install "fastly"
@@ -44,8 +44,8 @@ class Fastly < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fastly/cli/releases/download/v17.3.0/fastly_v17.3.0_linux-arm64.tar.gz"
-      sha256 "35aea1ddb32b0eb0210b9e3244d9a0a8ae6e40fe47d44e2ea3d42ffda61d98d8"
+      url "https://github.com/fastly/cli/releases/download/v18.0.0/fastly_v18.0.0_linux-arm64.tar.gz"
+      sha256 "225cccc9df5b97b6ffbf7bc4ba1aa45d7d5ae5de68dbacba27d9d9d26d2b51f1"
       define_method(:install) do
         system "make" if build.head?
         bin.install "fastly"
